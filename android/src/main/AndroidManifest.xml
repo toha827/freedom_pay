@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  package="kz.freedompay.freedom_pay">
+    <application>
+        <activity
+            android:name=".FreedomPayActivity"
+            android:theme="@android:style/Theme.NoTitleBar"
+            android:exported="false" />
+    </application>
+</manifest>
